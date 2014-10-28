@@ -1,0 +1,1 @@
+Just uninstall the prevoius version of ShaderlabVS and install new version after that. Or you may refer to the **Troubleshooting** section MSDN page: <http://technet.microsoft.com/en-us/library/dd465143%28v=vs.100%29>
